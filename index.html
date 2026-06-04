@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- ========================================
+         META TAGS E CONFIGURAÇÕES
+         ======================================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Artur - Desenvolvedor Java/Spring Boot e Analista de Dados">
+    <meta name="keywords" content="desenvolvedor, java, spring boot, analista de dados, backend">
+    <meta name="author" content="Artur">
+    
+    <title>Artur | Desenvolvedor Java & Analista de Dados</title>
+    
+    <!-- ========================================
+         FONTES DO GOOGLE
+         ======================================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- ========================================
+         ARQUIVO CSS PRINCIPAL
+         ======================================== -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ========================================
+         HEADER / NAVEGAÇÃO
+         O header fica fixo no topo da página
+         ======================================== -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <!-- Logo com iniciais -->
+            <a href="#home" class="nav__logo">
+                <span class="logo__text">AR</span>
+            </a>
+            
+            <!-- Menu de navegação -->
+            <ul class="nav__menu" id="nav-menu">
+                <li class="nav__item">
+                    <a href="#home" class="nav__link active">Início</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#about" class="nav__link">Sobre</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#timeline" class="nav__link">Jornada</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#stack" class="nav__link">Tecnologias</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#projects" class="nav__link">Projetos</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#contact" class="nav__link">Contato</a>
+                </li>
+            </ul>
+            
+            <!-- Botão do menu mobile (hamburger) -->
+            <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menu">
+                <span class="hamburger"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ========================================
+         MAIN - CONTEÚDO PRINCIPAL
+         ======================================== -->
+    <main class="main">
+        
+        <!-- ========================================
+             HERO SECTION - Seção inicial
+             ======================================== -->
+        <section class="hero section" id="home">
+            <div class="hero__container container">
+                <!-- Conteúdo do hero -->
+                <div class="hero__content">
+                    <!-- Badge de disponibilidade -->
+                    <div class="hero__badge">
+                        <span class="badge__dot"></span>
+                        <span>Disponível para oportunidades</span>
+                    </div>
+                    
+                    <!-- Título principal com efeito de digitação -->
+                    <h1 class="hero__title">
+                        Olá, eu sou <span class="highlight">Artur</span>
+                    </h1>
+                    
+                    <!-- Subtítulo com texto que muda -->
+                    <div class="hero__subtitle">
+                        <span class="typing__text" id="typing-text"></span>
+                        <span class="typing__cursor">|</span>
+                    </div>
+                    
+                    <!-- Descrição -->
+                    <p class="hero__description">
+                        Desenvolvedor Java/Spring Boot com experiência em análise de dados. 
+                        Tenho 18 anos e sou apaixonado por criar soluções tecnológicas 
+                        que fazem a diferença.
+                    </p>
+                    
+                    <!-- Botões de ação -->
+                    <div class="hero__buttons">
+                        <a href="#projects" class="btn btn--primary">
+                            <span>Ver Projetos</span>
+                            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn--secondary">
+                            <span>Entre em Contato</span>
+                        </a>
+                    </div>
+                    
+                    <!-- Links sociais -->
+                    <div class="hero__social">
+                        <a href="https://github.com/artur" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/artur" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:artur@email.com" class="social__link" aria-label="Email">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Imagem/Avatar decorativo -->
+                <div class="hero__image">
+                    <div class="hero__avatar">
+                        <div class="avatar__ring"></div>
+                        <div class="avatar__inner">
+                            <span class="avatar__initials">AR</span>
+                        </div>
+                    </div>
+                    <!-- Elementos decorativos flutuantes -->
+                    <div class="floating floating--1">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149M8.276 15.933s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218M13.116 11.475c1.158 1.333-.304 2.533-.304 2.533s2.939-1.518 1.589-3.418c-1.261-1.772-2.228-2.652 3.007-5.688 0-.001-8.216 2.051-4.292 6.573"/>
+                        </svg>
+                    </div>
+                    <div class="floating floating--2">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0L1.608 6v12L12 24l10.392-6V6L12 0zm-1.073 18.876l-5.651-3.263V8.387l5.651 3.263v7.226zm.682-8.404L6.058 7.209 11.609 3.95l5.551 3.259-5.551 3.263zm6.042 5.141l-5.651 3.263v-7.226l5.651-3.263v7.226z"/>
+                        </svg>
+                    </div>
+                    <div class="floating floating--3">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.568 14.656c-.248.608-1.053 1.113-2.202 1.262-.31.042-1.108.076-3.366.076-2.258 0-3.056-.034-3.366-.076-1.149-.149-1.954-.654-2.202-1.262-.195-.477-.268-1.237-.268-2.656s.073-2.179.268-2.656c.248-.608 1.053-1.113 2.202-1.262.31-.042 1.108-.076 3.366-.076 2.258 0 3.056.034 3.366.076 1.149.149 1.954.654 2.202 1.262.195.477.268 1.237.268 2.656s-.073 2.179-.268 2.656z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Indicador de scroll -->
+            <div class="scroll__indicator">
+                <span>Role para baixo</span>
+                <div class="scroll__mouse">
+                    <div class="scroll__wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             ABOUT SECTION - Sobre mim
+             ======================================== -->
+        <section class="about section" id="about">
+            <div class="container">
+                <!-- Título da seção -->
+                <div class="section__header">
+                    <span class="section__subtitle">Conheça-me</span>
+                    <h2 class="section__title">Sobre Mim</h2>
+                </div>
+                
+                <div class="about__content">
+                    <!-- Texto sobre -->
+                    <div class="about__text">
+                        <p>
+                            Tenho <strong>18 anos</strong> e sou apaixonado por tecnologia desde cedo. 
+                            Minha jornada começou com curiosidade sobre como os sistemas funcionam, 
+                            e hoje me especializo em <strong>desenvolvimento backend com Java e Spring Boot</strong>.
+                        </p>
+                        <p>
+                            Atualmente trabalho na <strong>Veracel Celulose</strong> como estagiário, 
+                            onde atuo tanto em <strong>análise de dados</strong> quanto no 
+                            <strong>desenvolvimento de soluções</strong> que otimizam processos internos.
+                        </p>
+                        <p>
+                            Acredito que a tecnologia tem o poder de transformar negócios e vidas. 
+                            Por isso, busco sempre aprender novas ferramentas e metodologias para 
+                            entregar soluções cada vez melhores.
+                        </p>
+                    </div>
+                    
+                    <!-- Cards de informações -->
+                    <div class="about__cards">
+                        <div class="about__card">
+                            <div class="card__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                                    <line x1="8" y1="21" x2="16" y2="21"/>
+                                    <line x1="12" y1="17" x2="12" y2="21"/>
+                                </svg>
+                            </div>
+                            <h3 class="card__title">Desenvolvimento</h3>
+                            <p class="card__description">Java, Spring Boot, APIs REST, Clean Code</p>
+                        </div>
+                        
+                        <div class="about__card">
+                            <div class="card__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="18" y1="20" x2="18" y2="10"/>
+                                    <line x1="12" y1="20" x2="12" y2="4"/>
+                                    <line x1="6" y1="20" x2="6" y2="14"/>
+                                </svg>
+                            </div>
+                            <h3 class="card__title">Análise de Dados</h3>
+                            <p class="card__description">SQL, Excel Avançado, Power BI, Python</p>
+                        </div>
+                        
+                        <div class="about__card">
+                            <div class="card__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                    <path d="M2 17l10 5 10-5"/>
+                                    <path d="M2 12l10 5 10-5"/>
+                                </svg>
+                            </div>
+                            <h3 class="card__title">Aprendizado</h3>
+                            <p class="card__description">Microservices, Docker, Cloud Computing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             TIMELINE SECTION - Jornada profissional
+             ======================================== -->
+        <section class="timeline section" id="timeline">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Minha Trajetória</span>
+                    <h2 class="section__title">Jornada Profissional</h2>
+                </div>
+                
+                <div class="timeline__container">
+                    <!-- Item 1 -->
+                    <div class="timeline__item">
+                        <div class="timeline__dot"></div>
+                        <div class="timeline__content">
+                            <span class="timeline__date">2024 - Presente</span>
+                            <h3 class="timeline__title">Estagiário - Veracel Celulose</h3>
+                            <p class="timeline__description">
+                                Análise de dados e desenvolvimento de soluções internas. 
+                                Criação de dashboards, automação de processos e desenvolvimento 
+                                de aplicações com Java/Spring Boot.
+                            </p>
+                            <div class="timeline__tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">Spring Boot</span>
+                                <span class="tag">SQL</span>
+                                <span class="tag">Power BI</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="timeline__item">
+                        <div class="timeline__dot"></div>
+                        <div class="timeline__content">
+                            <span class="timeline__date">2024</span>
+                            <h3 class="timeline__title">Início dos Estudos em Programação</h3>
+                            <p class="timeline__description">
+                                Mergulho profundo em Java e desenvolvimento backend. 
+                                Construção de projetos práticos e estudo de boas práticas 
+                                de programação.
+                            </p>
+                            <div class="timeline__tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">POO</span>
+                                <span class="tag">Git</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 3 -->
+                    <div class="timeline__item">
+                        <div class="timeline__dot"></div>
+                        <div class="timeline__content">
+                            <span class="timeline__date">2023</span>
+                            <h3 class="timeline__title">Primeiros Passos na Tecnologia</h3>
+                            <p class="timeline__description">
+                                Descoberta da paixão por tecnologia e análise de dados. 
+                                Aprendizado de Excel avançado, lógica de programação 
+                                e fundamentos de banco de dados.
+                            </p>
+                            <div class="timeline__tags">
+                                <span class="tag">Excel</span>
+                                <span class="tag">Lógica</span>
+                                <span class="tag">SQL Básico</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             STACK SECTION - Tecnologias
+             ======================================== -->
+        <section class="stack section" id="stack">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Minhas Ferramentas</span>
+                    <h2 class="section__title">Stack Tecnológica</h2>
+                </div>
+                
+                <div class="stack__grid">
+                    <!-- Backend -->
+                    <div class="stack__category">
+                        <h3 class="category__title">Backend</h3>
+                        <div class="stack__items">
+                            <div class="stack__item" data-tooltip="Java">
+                                <div class="stack__icon stack__icon--java">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149M8.276 15.933s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218M13.116 11.475c1.158 1.333-.304 2.533-.304 2.533s2.939-1.518 1.589-3.418c-1.261-1.772-2.228-2.652 3.007-5.688 0-.001-8.216 2.051-4.292 6.573M19.33 20.504s.679.559-.747.991c-2.712.822-11.288.85-13.67.026-.856-.295.75-.704 1.254-.79.527-.09.828-.073.828-.073-.953-.671-6.156 1.317-2.643 1.886 9.58 1.553 17.462-.7 14.978-2.04M9.292 13.21s-4.362 1.036-1.544 1.412c1.189.159 3.561.123 5.77-.062 1.806-.152 3.618-.477 3.618-.477s-.637.272-1.098.587c-4.429 1.165-12.986.623-10.522-.568 2.082-1.006 3.776-.892 3.776-.892M17.116 17.584c4.503-2.34 2.421-4.589.968-4.285-.355.074-.515.138-.515.138s.132-.207.385-.297c2.875-1.011 5.086 2.981-.928 4.562 0-.001.07-.062.09-.118M14.401 0s2.494 2.494-2.365 6.33c-3.896 3.077-.889 4.832 0 6.836-2.274-2.053-3.943-3.858-2.824-5.539 1.644-2.469 6.197-3.665 5.189-7.627M9.734 23.924c4.322.277 10.959-.154 11.116-2.198 0 0-.302.775-3.572 1.391-3.688.694-8.239.613-10.937.168 0-.001.553.457 3.393.639"/>
+                                    </svg>
+                                </div>
+                                <span>Java</span>
+                            </div>
+                            <div class="stack__item" data-tooltip="Spring Boot">
+                                <div class="stack__icon stack__icon--spring">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M21.8 5.2c-1.2-1.7-2.9-3-4.9-3.9C14.9.4 12.6 0 10.3 0 7.5 0 4.9.8 2.7 2.2c.5.5.9 1.1 1.3 1.7.3.4.5.8.8 1.3C6.3 4 8.2 3.4 10.3 3.4c1.9 0 3.7.4 5.3 1.1 1.6.7 2.9 1.8 3.9 3.2.6.9 1.1 1.8 1.4 2.9.3 1 .5 2.1.5 3.2 0 2.3-.8 4.4-2.1 6.1-1.4 1.8-3.3 3-5.4 3.6-1 .3-2.1.4-3.2.4-1.6 0-3.1-.3-4.5-.9l-.7-.3c-.4.6-.8 1.1-1.3 1.6 2.1 1.3 4.6 2 7.2 2 2.3 0 4.5-.5 6.5-1.5 2-1 3.7-2.4 5-4.2 1.3-1.8 2-3.9 2-6.1.1-2.1-.5-4.1-1.6-5.9-.3-.4-.6-.9-1-1.3zM5.7 20.7c1.1-.7 1.9-1.6 2.5-2.7.5-1.1.8-2.4.7-3.7 0-1.3-.4-2.5-1-3.5-.7-1-1.6-1.9-2.7-2.4-1.1-.6-2.3-.9-3.6-.9h-.3c-.4.6-.7 1.3-.9 1.9-.3.9-.5 1.9-.5 2.9 0 1.4.3 2.7.8 3.9.5 1.2 1.3 2.2 2.3 3.1 1 .9 2.1 1.5 3.4 1.8-.3-.2-.5-.3-.7-.4z"/>
+                                    </svg>
+                                </div>
+                                <span>Spring Boot</span>
+                            </div>
+                            <div class="stack__item" data-tooltip="Maven">
+                                <div class="stack__icon stack__icon--maven">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 0L1.608 6v12L12 24l10.392-6V6L12 0zm-1.073 18.876l-5.651-3.263V8.387l5.651 3.263v7.226zm.682-8.404L6.058 7.209 11.609 3.95l5.551 3.259-5.551 3.263zm6.042 5.141l-5.651 3.263v-7.226l5.651-3.263v7.226z"/>
+                                    </svg>
+                                </div>
+                                <span>Maven</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Banco de Dados -->
+                    <div class="stack__category">
+                        <h3 class="category__title">Banco de Dados</h3>
+                        <div class="stack__items">
+                            <div class="stack__item" data-tooltip="PostgreSQL">
+                                <div class="stack__icon stack__icon--postgres">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M17.128 0a10.134 10.134 0 0 0-2.755.403l-.063.02a10.922 10.922 0 0 0-1.612.552l-.024.01c-.199.086-.387.18-.568.28A9.687 9.687 0 0 0 10.5.5a9.587 9.587 0 0 0-4.277 1.013A9.463 9.463 0 0 0 3.4 3.886a9.32 9.32 0 0 0-1.833 3.187 9.576 9.576 0 0 0-.617 3.384c0 1.263.23 2.491.682 3.65a9.5 9.5 0 0 0 1.875 3.01 9.476 9.476 0 0 0 2.843 2.123 9.533 9.533 0 0 0 3.541 1.011c.068.003.136.005.204.005h.003c1.073 0 2.112-.19 3.082-.548.046-.016.091-.035.136-.052l.056-.02c.053-.02.106-.04.158-.063.33.41.71.78 1.135 1.1a5.56 5.56 0 0 0 3.375 1.117 5.558 5.558 0 0 0 3.8-1.5 5.524 5.524 0 0 0 1.649-3.59 5.527 5.527 0 0 0-1.06-3.726 5.56 5.56 0 0 0-1.106-1.137c.015-.217.024-.436.024-.656 0-1.263-.23-2.491-.682-3.65a9.5 9.5 0 0 0-1.875-3.01A9.476 9.476 0 0 0 17.128 0z"/>
+                                    </svg>
+                                </div>
+                                <span>PostgreSQL</span>
+                            </div>
+                            <div class="stack__item" data-tooltip="MySQL">
+                                <div class="stack__icon stack__icon--mysql">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M16.405 5.676c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153zM5.77 18.87h-.927a50.854 50.854 0 0 0-.27-4.41l.004-.001c.153.436.312.869.477 1.3l.716 3.111zm2.716 0h-.862l-.408-1.932h-2.13l-.403 1.932h-.827l1.804-7.89h1.062l1.764 7.89zM12 5.676c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153z"/>
+                                    </svg>
+                                </div>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="stack__item" data-tooltip="H2 Database">
+                                <div class="stack__icon stack__icon--h2">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                                        <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                                        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                                    </svg>
+                                </div>
+                                <span>H2</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- DevOps & Tools -->
+                    <div class="stack__category">
+                        <h3 class="category__title">DevOps & Tools</h3>
+                        <div class="stack__items">
+                            <div class="stack__item" data-tooltip="Git">
+                                <div class="stack__icon stack__icon--git">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/>
+                                    </svg>
+                                </div>
+                                <span>Git</span>
+                            </div>
+                            <div class="stack__item" data-tooltip="Docker">
+                                <div class="stack__icon stack__icon--docker">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M13.983 11.078h2.119a.186.186 0 0 0 .186-.185V9.006a.186.186 0 0 0-.186-.186h-2.119a.185.185 0 0 0-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 0 0 .186-.186V3.574a.186.186 0 0 0-.186-.185h-2.118a.185.185 0 0 0-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 0 0 .186-.186V6.29a.186.186 0 0 0-.186-.185h-2.118a.185.185 0 0 0-.185.185v1.887c0 .102.082.186.185.186m-2.93 0h2.12a.186.186 0 0 0 .184-.186V6.29a.185.185 0 0 0-.185-.185H8.1a.185.185 0 0 0-.185.185v1.887c0 .102.083.186.185.186m-2.964 0h2.119a.186.186 0 0 0 .185-.186V6.29a.185.185 0 0 0-.185-.185H5.136a.186.186 0 0 0-.186.185v1.887c0 .102.084.186.186.186m5.893 2.715h2.118a.186.186 0 0 0 .186-.185V9.006a.186.186 0 0 0-.186-.186h-2.118a.185.185 0 0 0-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 0 0 .184-.185V9.006a.185.185 0 0 0-.184-.186h-2.12a.185.185 0 0 0-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 0 0 .185-.185V9.006a.185.185 0 0 0-.185-.186h-2.119a.185.185 0 0 0-.185.185v1.888c0 .102.084.185.185.185m-2.92 0h2.12a.185.185 0 0 0 .184-.185V9.006a.185.185 0 0 0-.184-.186h-2.12a.186.186 0 0 0-.185.185v1.888c0 .102.084.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 0 0-.75.748 11.376 11.376 0 0 0 .692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.248 12.248 0 0 0 3.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288Z"/>
+                                    </svg>
+                                </div>
+                                <span>Docker</span>
+                            </div>
+                            <div class="stack__item" data-tooltip="Postman">
+                                <div class="stack__icon stack__icon--postman">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M13.527.099C6.955-.744.942 3.9.099 10.473c-.843 6.572 3.8 12.584 10.373 13.428 6.573.843 12.587-3.801 13.428-10.374C24.744 6.955 20.101.943 13.527.099zm2.471 7.485a.855.855 0 0 0-.593.25l-4.453 4.453-.307-.307-.643-.643 4.44-4.452a.856.856 0 1 0 1.556.699zm-3.59 6.005l.307.307-2.592 2.592a.856.856 0 1 0-1.18-1.238l2.871-2.871.594.593v.617zm-1.093 4.79a.856.856 0 1 0-.003-1.711.856.856 0 0 0 .003 1.711z"/>
+                                    </svg>
+                                </div>
+                                <span>Postman</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Data & Analytics -->
+                    <div class="stack__category">
+                        <h3 class="category__title">Dados & Analytics</h3>
+                        <div class="stack__items">
+                            <div class="stack__item" data-tooltip="Python">
+                                <div class="stack__icon stack__icon--python">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/>
+                                    </svg>
+                                </div>
+                                <span>Python</span>
+                            </div>
+                            <div class="stack__item" data-tooltip="Power BI">
+                                <div class="stack__icon stack__icon--powerbi">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M10.005 13.07h1.5v7.5h-1.5v-7.5zm3 1.5h1.5v6h-1.5v-6zm3 2h1.5v4h-1.5v-4zm-9-5h1.5v9h-1.5v-9zm-3 2.5h1.5v6.5h-1.5v-6.5zm15-5h1.5v10.5h-1.5V9.07z"/>
+                                    </svg>
+                                </div>
+                                <span>Power BI</span>
+                            </div>
+                            <div class="stack__item" data-tooltip="Excel">
+                                <div class="stack__icon stack__icon--excel">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M23 1.5q.41 0 .7.3.3.29.3.7v19q0 .41-.3.7-.29.3-.7.3H7q-.41 0-.7-.3-.3-.29-.3-.7V18H1q-.41 0-.7-.3-.3-.29-.3-.7V7q0-.41.3-.7Q.58 6 1 6h5V2.5q0-.41.3-.7.29-.3.7-.3zM1 16.5h5V7.5H1zM14 16.5V7.5H7v9zM7 2.5V6h7V3.56q0-.3-.15-.52-.16-.21-.42-.31L7.68 2.5zm9 0L14.32 3h7.18v-.5q0-.41-.3-.7-.29-.3-.7-.3zm6.5 18v-15H21V18H7v3.5h15.5z"/>
+                                    </svg>
+                                </div>
+                                <span>Excel</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             PROJECTS SECTION - Projetos
+             ======================================== -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Meu Trabalho</span>
+                    <h2 class="section__title">Projetos em Destaque</h2>
+                </div>
+                
+                <div class="projects__grid">
+                    <!-- Projeto 1 -->
+                    <article class="project__card">
+                        <div class="project__image">
+                            <div class="project__placeholder">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M12 3v18m9-9H3"/>
+                                    <circle cx="12" cy="12" r="10"/>
+                                </svg>
+                            </div>
+                            <div class="project__overlay">
+                                <a href="#" class="project__link" aria-label="Ver projeto">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                        <polyline points="15 3 21 3 21 9"/>
+                                        <line x1="10" y1="14" x2="21" y2="3"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="project__link" aria-label="Ver código">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Desperdício Zero</h3>
+                            <p class="project__description">
+                                Sistema para redução de desperdício de alimentos conectando 
+                                restaurantes a instituições de caridade.
+                            </p>
+                            <div class="project__tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">Spring Boot</span>
+                                <span class="tag">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Projeto 2 -->
+                    <article class="project__card">
+                        <div class="project__image">
+                            <div class="project__placeholder">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                    <path d="M12 8v8m-4-4h8"/>
+                                </svg>
+                            </div>
+                            <div class="project__overlay">
+                                <a href="#" class="project__link" aria-label="Ver projeto">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                        <polyline points="15 3 21 3 21 9"/>
+                                        <line x1="10" y1="14" x2="21" y2="3"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="project__link" aria-label="Ver código">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Sistema Financeiro</h3>
+                            <p class="project__description">
+                                Aplicação completa para gestão financeira pessoal com 
+                                controle de receitas, despesas e relatórios.
+                            </p>
+                            <div class="project__tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">Spring Boot</span>
+                                <span class="tag">MySQL</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Projeto 3 -->
+                    <article class="project__card">
+                        <div class="project__image">
+                            <div class="project__placeholder">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                    <path d="M3 9h18M9 21V9"/>
+                                </svg>
+                            </div>
+                            <div class="project__overlay">
+                                <a href="#" class="project__link" aria-label="Ver projeto">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                        <polyline points="15 3 21 3 21 9"/>
+                                        <line x1="10" y1="14" x2="21" y2="3"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="project__link" aria-label="Ver código">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Sistema Bancário</h3>
+                            <p class="project__description">
+                                Simulação de sistema bancário com operações de conta, 
+                                transferências e histórico de transações.
+                            </p>
+                            <div class="project__tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">POO</span>
+                                <span class="tag">Collections</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Projeto 4 -->
+                    <article class="project__card">
+                        <div class="project__image">
+                            <div class="project__placeholder">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                                    <line x1="9" y1="9" x2="9.01" y2="9"/>
+                                    <line x1="15" y1="9" x2="15.01" y2="9"/>
+                                </svg>
+                            </div>
+                            <div class="project__overlay">
+                                <a href="#" class="project__link" aria-label="Ver projeto">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                        <polyline points="15 3 21 3 21 9"/>
+                                        <line x1="10" y1="14" x2="21" y2="3"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="project__link" aria-label="Ver código">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Delivery de Pizzaria</h3>
+                            <p class="project__description">
+                                Sistema de pedidos online para pizzaria com cardápio, 
+                                carrinho e gestão de entregas.
+                            </p>
+                            <div class="project__tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">Spring Boot</span>
+                                <span class="tag">API REST</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             STATS SECTION - Estatísticas
+             ======================================== -->
+        <section class="stats section">
+            <div class="container">
+                <div class="stats__grid">
+                    <div class="stat__item">
+                        <span class="stat__number" data-target="1">0</span>
+                        <span class="stat__suffix">+</span>
+                        <span class="stat__label">Ano de Experiência</span>
+                    </div>
+                    <div class="stat__item">
+                        <span class="stat__number" data-target="4">0</span>
+                        <span class="stat__suffix">+</span>
+                        <span class="stat__label">Projetos Concluídos</span>
+                    </div>
+                    <div class="stat__item">
+                        <span class="stat__number" data-target="10">0</span>
+                        <span class="stat__suffix">+</span>
+                        <span class="stat__label">Tecnologias Dominadas</span>
+                    </div>
+                    <div class="stat__item">
+                        <span class="stat__number" data-target="500">0</span>
+                        <span class="stat__suffix">+</span>
+                        <span class="stat__label">Horas de Estudo</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             CONTACT SECTION - Contato
+             ======================================== -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Vamos Conversar</span>
+                    <h2 class="section__title">Entre em Contato</h2>
+                </div>
+                
+                <div class="contact__content">
+                    <!-- Informações de contato -->
+                    <div class="contact__info">
+                        <p class="contact__description">
+                            Estou sempre aberto a novas oportunidades e parcerias. 
+                            Se você tem um projeto interessante ou quer apenas bater um papo 
+                            sobre tecnologia, entre em contato!
+                        </p>
+                        
+                        <div class="contact__items">
+                            <div class="contact__item">
+                                <div class="contact__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                        <polyline points="22,6 12,13 2,6"/>
+                                    </svg>
+                                </div>
+                                <div class="contact__text">
+                                    <span class="contact__label">Email</span>
+                                    <a href="mailto:artur@email.com">artur@email.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact__item">
+                                <div class="contact__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                    </svg>
+                                </div>
+                                <div class="contact__text">
+                                    <span class="contact__label">Telefone</span>
+                                    <a href="tel:+5573999999999">(73) 99999-9999</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact__item">
+                                <div class="contact__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                        <circle cx="12" cy="10" r="3"/>
+                                    </svg>
+                                </div>
+                                <div class="contact__text">
+                                    <span class="contact__label">Localização</span>
+                                    <span>Bahia, Brasil</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Links sociais -->
+                        <div class="contact__social">
+                            <a href="https://github.com/artur" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="GitHub">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                            </a>
+                            <a href="https://linkedin.com/in/artur" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Formulário de contato -->
+                    <form class="contact__form" id="contact-form">
+                        <div class="form__group">
+                            <label for="name" class="form__label">Nome</label>
+                            <input type="text" id="name" name="name" class="form__input" placeholder="Seu nome" required>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="email" class="form__label">Email</label>
+                            <input type="email" id="email" name="email" class="form__input" placeholder="seu@email.com" required>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="subject" class="form__label">Assunto</label>
+                            <input type="text" id="subject" name="subject" class="form__input" placeholder="Assunto da mensagem">
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="message" class="form__label">Mensagem</label>
+                            <textarea id="message" name="message" class="form__textarea" placeholder="Sua mensagem..." rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn--primary btn--full">
+                            <span>Enviar Mensagem</span>
+                            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"/>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <p class="footer__text">
+                    Desenvolvido com dedicação por <strong>Artur</strong>
+                </p>
+                <p class="footer__quote">
+                    "A tecnologia move o mundo, e eu escolhi mover com ela."
+                </p>
+                <p class="footer__copyright">
+                    &copy; 2024 Artur. Todos os direitos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================
+         ARQUIVO JAVASCRIPT PRINCIPAL
+         ======================================== -->
+    <script src="js/script.js"></script>
+</body>
+</html>
